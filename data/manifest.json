@@ -1,0 +1,1 @@
+{"schema":1,"build_id":"20261223194243","data_date":"2026-12-23","kdf":{"alg":"PBKDF2-SHA256","iterations":200000,"salt_b64":"7Uw9IVoiyA3njBxYcI5PbQ=="},"check":{"iv_b64":"YRMkPeyhR0PHGxtn","ct_b64":"XZGr1N3uUhmEGQ53rq7fk9V+5+LbG8QeADTwuA=="},"core":"data/core.enc","reits_prefix":"data/reits/"}

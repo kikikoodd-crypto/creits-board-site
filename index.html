@@ -1,1 +1,42 @@
-<h1>C-REITs 面板准备中</h1>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>C-REITs 市场监控面板</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light;--page:#fff;--sidebar:#f5f5f2;--line:#dce2dc;--text:#262925;--muted:#636d66;--accent:#237a61;--danger:#a23838;--font-ui:13px}
+:root[data-theme=dark]{color-scheme:dark;--page:#17201f;--sidebar:#101716;--line:#344441;--text:#e6eeeb;--muted:#abbcb7;--accent:#75d5b6;--danger:#ff918f}
+</style>
+<link rel="stylesheet" href="assets/reits-panel.css?v=e22f48f3ea5e">
+<script defer src="assets/reits-static-client.js?v=b8541779c1ec"></script>
+<script defer src="assets/vendor/echarts.min.js?v=bf4a223524e4"></script>
+<script defer src="assets/reits-charts.js?v=465f79b7521a"></script>
+<script defer src="assets/reits-panel.js?v=0c418d79a6a9"></script>
+</head>
+<body class="rt-public">
+<header class="rt-mast">
+  <strong id="board-name" hidden>C-REITs 市场监控面板</strong>
+  <button id="theme" type="button" aria-label="切换主题" title="切换主题">深色模式</button>
+  <button id="lock" type="button" hidden>锁定退出</button>
+</header>
+<main id="gate">
+  <form id="unlock" autocomplete="off">
+    <svg viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+      <path d="M4 34V17L14 12V34M14 34V7L25 3V34M25 34V14L35 19V34M1 34H39"/>
+    </svg>
+    <h1>C-REITs 市场监控面板</h1>
+    <p id="as-of">正在读取数据日期…</p>
+    <input type="password" id="password" placeholder="访问密码" aria-label="访问密码" required autocomplete="off">
+    <label><input type="checkbox" id="remember">本设备记住解锁状态（7 天）</label>
+    <button id="enter" disabled>进入面板</button>
+    <div id="message" role="alert"></div>
+  </form>
+</main>
+<main id="reits-public-root" hidden></main>
+<footer>仅供内部投研交流参考，不构成任何投资建议 · 数据源自公开市场行情与定期统计口径</footer>
+
+</body></html>
